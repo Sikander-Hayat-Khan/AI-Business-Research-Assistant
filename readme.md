@@ -82,6 +82,7 @@ python main.py
 
 ## Project Structure
 
+```text
 synapse_research_assistant/
 ├── .env                    # API keys (not included in submission)
 ├── requirements.txt        # Dependencies
@@ -93,8 +94,7 @@ synapse_research_assistant/
     ├── research_agent.py   # Agent 2 — web research
     ├── validator_agent.py  # Agent 3 — quality validation
     └── synthesis_agent.py  # Agent 4 — response generation
-
----
+```
 
 ## Features Implemented
 
